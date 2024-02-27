@@ -14,7 +14,7 @@ This crate contains a parser capable of handling 1v1 replays. `Game` objects are
 
 `lib.rs` - Contains several bare functions to process bulk replays
 
-`game.rs` - Main file for the `Game` and `GameStub` container functionality, including the `GameMetadata` trait which allows generic access to .slp metadata fields. `GameStub`s skip parsing frame data, and do not read the entire .slp file into memory, saving on both CPU and disk time. The parsing logic is handled in `parse.rs`
+`game.rs` - Main file for the `Game` and `GameStub` container functionality, including the `GameMetadata` trait which allows generic access to .slp metadata fields. `GameStub` objects skip parsing frame data, and do not read the entire .slp file into memory, saving on both CPU and disk time. The parsing logic is handled in `parse.rs`
 
 `parse.rs` - Contains .slp -> `Game` impl, dispatches to `events`
 
